@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Steam Clone</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+    <header>
+        <h1>Steam Clone</h1>
+        <button type="button" id="boton-menu" class="boton-menu" aria-label="Abrir menú de navegación"
+            aria-controls="menu-navegacion" aria-expanded="false">
+            ☰
+        </button>
+        <nav id="menu-navegacion" class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="listado.html">Listado</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="interfaz-adicional.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Crear una cuenta en Steam Clone</h2>
+            <p>Completa tus datos para unirte a nuestra comunidad gamer y gestionar tu biblioteca digital.</p>
+
+
+            <form id="formulario-registro" novalidate>
+                <p>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Patrick">
+                </p>
+
+                <p>
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="usuario@correo.com">
+                </p>
+
+                <p>
+                    <label for="contrasena">Contraseña (mínimo 8 caracteres):</label>
+                    <input type="password" id="contrasena" name="contrasena" placeholder="••••••••">
+                </p>
+
+                <!-- Campos adicionales del Avance 1 -->
+                <p>
+                    <label for="fecha">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha" name="fecha">
+                </p>
+
+                <p>
+                    <label for="pais">País o región:</label>
+                    <select id="pais" name="pais">
+                        <option value="pe">Perú</option>
+                        <option value="mx">México</option>
+                        <option value="co">Colombia</option>
+                        <option value="ar">Argentina</option>
+                        <option value="cl">Chile</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="biografia">Géneros favoritos (opcional):</label>
+                    <textarea id="biografia" name="biografia"
+                        placeholder="Cuéntanos qué tipo de juegos prefieres..."></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="terminos" name="terminos">
+                    <label for="terminos">Acepto los términos y condiciones de Steam Clone.</label>
+                </p>
+
+                <button type="submit">Crear cuenta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Steam Clone. Todos los derechos reservados.</p>
+        <p>
+            Síguenos en:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">X</a>
+        </p>
+        <p>Contacto: contacto@steamclone.com</p>
+        <p>Steam Clone - Tu tienda digital de videojuegos.</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/formulario.js"></script>
+</body>
+
+</html>

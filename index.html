@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam Clone - Tienda Digital de Videojuegos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+    <header>
+        <h1>Steam Clone</h1>
+        <button type="button" id="boton-menu" class="boton-menu" aria-label="Abrir menú de navegación"
+            aria-controls="menu-navegacion" aria-expanded="false">☰</button>
+        <nav id="menu-navegacion" class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="listado.html">Listado</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="interfaz-adicional.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bienvenido a Steam Clone</h2>
+            <p>Descubre una amplia selección de videojuegos para PC y encuentra tus próximos títulos favoritos con
+                ofertas exclusivas.</p>
+            <button type="button" id="boton-abrir-modal">Ver promoción de temporada</button>
+        </section>
+
+        <section>
+            <h2>Videojuegos destacados</h2>
+            <p>Haz clic en cualquier portada para ver su ficha técnica y precio especial.</p>
+            <div id="galeria-destacados">
+                <img src="imagenes/juego1.jpg" alt="Starfield" class="portada-juego"
+                    data-titulo="Starfield: Edición Galáctica" data-genero="RPG · Exploración Espacial"
+                    data-precio="S/ 189.90 (-20%)"
+                    data-descripcion="Explora más de mil planetas en este juego de rol de nueva generación ambientado entre las estrellas.">
+
+                <img src="imagenes/juego2.jpg" alt="Forza Motorsport" class="portada-juego"
+                    data-titulo="Forza Motorsport GT" data-genero="Simulación · Carreras" data-precio="S/ 149.90 (-30%)"
+                    data-descripcion="Compite en más de 500 autos reales en circuitos mundialmente famosos con clima dinámico y física avanzada.">
+
+                <img src="imagenes/juego3.jpg" alt="Ori and the Will of the Wisps" class="portada-juego"
+                    data-titulo="Ori and the Will of the Wisps" data-genero="Plataformas · Aventura Fantástica"
+                    data-precio="S/ 59.90 (-50%)"
+                    data-descripcion="Embárcate en una aventura en un mundo vasto donde enfrentarás enemigos gigantescos en un entorno pintado a mano.">
+
+                <img src="imagenes/juego4.jpg" alt="S.T.A.L.K.E.R. 2" class="portada-juego"
+                    data-titulo="S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+                    data-genero="Acción · Disparos en Primera Persona" data-precio="S/ 199.90 (-15%)"
+                    data-descripcion="Adéntrate en la Zona de Exclusión llena de anomalías mortales y artefactos en una historia no lineal de supervivencia.">
+            </div>
+        </section>
+
+        <section>
+            <h2>¿Por qué elegir Steam Clone?</h2>
+            <div class="contenedor-catalogo">
+                <article class="tarjeta-videojuego">
+                    <h3>Descarga Instantánea</h3>
+                    <p>Accede a tus títulos inmediatamente después de completar tu orden digital.</p>
+                </article>
+                <article class="tarjeta-videojuego">
+                    <h3>Ofertas Semanales</h3>
+                    <p>Descuentos exclusivos de hasta el 50% en lanzamientos y clásicos de PC.</p>
+                </article>
+                <article class="tarjeta-videojuego">
+                    <h3>Comunidad Activa</h3>
+                    <p>Comparte reseñas, guías y logros con miles de jugadores conectados.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Steam Clone. Todos los derechos reservados.</p>
+        <p>Síguenos en: <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">X</a></p>
+        <p>Contacto: contacto@steamclone.com</p>
+    </footer>
+
+    <!-- Ventana Modal -->
+    <div id="ventana-modal" class="ventana-modal" aria-hidden="true">
+        <div class="contenido-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+            <button type="button" id="boton-cerrar-modal" class="boton-cerrar-modal"
+                aria-label="Cerrar ventana">✕</button>
+            <h2 id="titulo-modal">Promoción especial</h2>
+            <p id="modal-genero" style="color: #66c0f4; font-weight: bold;"></p>
+            <p id="modal-descripcion">Descubre nuestros videojuegos destacados con descuentos por tiempo limitado.</p>
+            <p id="modal-precio" style="font-size: 1.2rem; color: #b8f5c4; font-weight: bold;"></p>
+        </div>
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/modal.js"></script>
+</body>
+
+</html>

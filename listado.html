@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado - Steam Clone</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <header>
+        <h1>Steam Clone</h1>
+        <button type="button" id="boton-menu" class="boton-menu" aria-label="Abrir menú de navegación"
+            aria-controls="menu-navegacion" aria-expanded="false">
+            ☰
+        </button>
+        <nav id="menu-navegacion" class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="listado.html">Listado</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="interfaz-adicional.html">Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Catálogo de videojuegos</h2>
+            <p>Filtra por categoría o añade tus títulos favoritos al carrito de compras.</p>
+
+            <p>
+                <label for="filtro-genero">Filtrar por género:</label>
+                <select id="filtro-genero">
+                    <option value="Todos">Todos los géneros</option>
+                    <option value="RPG">RPG</option>
+                    <option value="Acción">Acción</option>
+                    <option value="Aventura">Aventura</option>
+                    <option value="Simulación">Simulación</option>
+                </select>
+            </p>
+
+            <p id="contador-carrito" class="mensaje-exito">🛒 Juegos seleccionados: 0</p>
+
+            <div id="contenedor-catalogo" class="contenedor-catalogo"></div>
+        </section>
+    </main>
+
+
+
+    <footer>
+        <p>&copy; 2026 Steam Clone. Todos los derechos reservados.</p>
+        <p>
+            Síguenos en:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">X</a>
+        </p>
+        <p>Contacto: contacto@steamclone.com</p>
+        <p>Steam Clone - Tu tienda digital de videojuegos.</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/catalogo.js"></script>
+</body>
+
+
+</html>
