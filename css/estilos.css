@@ -790,7 +790,7 @@ button:hover .icono {
 }
 
 /* ========================================
-   19. RESPONSIVO APF3 (TABLETA Y ESCRITORIO)
+   19. RESPONSIVO (TABLETA Y ESCRITORIO)
 ======================================== */
 
 @media (min-width: 768px) {
@@ -812,4 +812,31 @@ button:hover .icono {
     .contenedor-catalogo {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+}
+
+/* ========================================
+   20. ESTADO ACTIVO Y ALINEACIÓN
+======================================== */
+
+.menu-navegacion a.enlace-activo {
+    background-color: var(--color-celeste);
+    color: #0b141c;
+    font-weight: bold;
+}
+
+main {
+    gap: 28px;
+}
+
+main section>p {
+    max-width: 65ch;
+}
+
+.tarjeta-videojuego {
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-videojuego button {
+    margin-top: auto;
 }
